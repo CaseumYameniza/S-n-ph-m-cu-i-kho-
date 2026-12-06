@@ -1,0 +1,209 @@
+:root {
+  --bg-main: rgb(11, 14, 20);
+  --bg-surface: rgb(21, 27, 40);
+  --accent-color: rgb(0, 240, 181);
+  --font-heading: ui-rounded, 'Arial Rounded MT Bold', 'Trebuchet MS', sans-serif;
+  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+* {
+  font-family: var(--font-body);
+  padding: 1px;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background-color: var(--bg-main);
+}
+.Form {
+    color: var(--accent-color);
+    font-size: 18px;
+    border-radius: 1%;
+    font-weight: 700;
+    background-color: var(--bg-surface);
+    width: 70vw;
+    position: relative;
+    padding: 1vw;
+    border: solid 1px var(--accent-color);
+}
+.ThanhNhap {
+    width: 67.5vw;
+    background-color: white;
+}
+.button {
+    background-color: var(--accent-color);
+    color: var(--bg-surface)
+}
+.RegisterLoginTitle {
+    font-family:  var(--font-heading);
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--accent-color);
+}
+.RegisterLoginContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    top: 125px;
+}
+.Link {
+    text-decoration: none;
+}
+.Link:hover {
+    text-decoration: solid underline;
+}
+.NavBar {
+    background-color: var(--bg-surface);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+.NavBarTitle {
+    display: flex;
+    flex-direction: column;
+    font-weight: 700;
+    font-size: 40px;
+    font-family: var(--font-heading);
+    color: white;
+}
+#Icon {
+    background-color: var(--accent-color);
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 55px;
+    width: 70px;
+    height: 70px;
+    font-weight: 700;
+}
+.UserMenu {
+    position: relative;
+}
+.LogOutPopUp {
+    display: none;
+    position: absolute;
+    right: 7px;
+    top: 80px;
+}
+.LogOutPopUp.show {
+    display: block;
+}
+#confirmLogOut {
+    background-color: var(--bg-main);
+    color: var(--accent-color);
+    font-size: 15px;
+    font-weight: 700;
+    font-family: var(--font-body);
+}
+
+.WeatherBox {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 2px;
+    color: white;
+    background-color: var(--accent-color);
+    font-family: var(--font-body);
+    border: white 1px solid;
+    border-radius: 5%;
+}
+.WeatherBox h2 {
+    font-size: 18px;
+    margin: 0;
+}
+.WeatherBox p {
+    font-size: 14px;
+    margin: 0;
+}
+.WeatherBox img {
+    width: 50px;
+    height: 50px;
+}
+.GameBox {
+    margin-top: 100px;
+    display: grid;
+    position: relative;
+    background-color: var(--bg-main);
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+.GameBoxColor {
+    color: var(--accent-color);
+    font-family: var(--font-body);
+    font-weight: 700;
+}
+.ContainerOfGame {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: var(--bg-surface);
+    border: 2px solid var(--accent-color);
+}
+.GameBoxRow1 {
+    display: flex;
+    flex-direction: row;
+    gap: 2vw;
+}
+.PlayButtonDisplay {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.PlayButton {
+    background-color: var(--accent-color);
+    color: white;
+    width: 7vw;
+}
+.colorChange {
+    color: white
+}
+.colorChange:hover{
+    color: var(--bg-main)
+}
+.FootBar {
+    background-color: var(--accent-color);
+    position: relative;
+    top: 50px;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+}
+
+
+.FootBar2 {
+    background-color: var(--accent-color);
+    position: fixed;
+    bottom: 0px;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    width: 100vw;
+}
+
+.FootBarColumn2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 20px;
+}
+.LinkPhim {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+.LinkPhim:hover {
+    text-decoration: underline;
+}
+.DanhSachPhim {
+    display: flex;
+    flex-direction: column;
+}
+.DanhSachHienThi {
+    display: flex;
+    flex-direction: row;
+    font-family: var(--font-heading);
+}

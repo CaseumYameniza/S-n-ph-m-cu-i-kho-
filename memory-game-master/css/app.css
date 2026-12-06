@@ -1,0 +1,231 @@
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #ffffff url('../img/geometry2.png'); /* Background pattern from Subtle Patterns */
+    font-family: 'Coda', cursive;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+header .timer {
+    text-align: center;
+    font-weight: 100;
+    font-size: 35px;
+    margin: -15px 0 -30px;
+}
+
+h1 {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 300;
+}
+
+/*
+ * Styles for the deck of cards
+ */
+
+.deck {
+    width: 660px;
+    min-height: 680px;
+    background: linear-gradient(160deg, #02ccba 0%, #aa7ecd 100%);
+    padding: 32px;
+    border-radius: 10px;
+    box-shadow: 12px 15px 20px 0 rgba(46, 61, 73, 0.5);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 0 3em;
+}
+
+.deck .card {
+    height: 125px;
+    width: 125px;
+    background: #2e3d49;
+    font-size: 0;
+    color: #ffffff;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 5px 2px 20px 0 rgba(46, 61, 73, 0.5);
+}
+
+.deck .card.open {
+    transform: rotateY(0);
+    background: #02b3e4;
+    cursor: default;
+}
+
+.deck .card.show {
+    font-size: 33px;
+}
+
+.deck .card.match {
+    cursor: default;
+    background: #02ccba;
+    font-size: 33px;
+}
+
+.deck .card.wrong {
+    cursor: default;
+    background: #c15050;
+    font-size: 33px;
+}
+
+/*
+ * Styles for the Score Panel
+ */
+
+.score-panel {
+    text-align: left;
+    width: 345px;
+    margin-bottom: 10px;
+}
+
+.score-panel .stars {
+    margin: 0;
+    padding: 0;
+    display: inline-block;
+    margin: 0 5px 0 0;
+}
+
+.score-panel .stars li {
+    list-style: none;
+    display: inline-block;
+}
+
+.score-panel .restart {
+    float: right;
+    cursor: pointer;
+}
+
+/*
+Styles for Popup
+*/
+
+.popup {
+    height: 300px;
+    width: 425px;
+    font-size: 20px;
+    color: #333;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.popup > * {
+    margin: 2px;
+}
+
+.popup .star_stats {
+    padding: 0;
+    list-style: none;
+}
+
+.popup p {
+    font-size: 0.9em;
+    margin: 0px;
+}
+
+.popup .star_stats li {
+    display: inline-block;
+    font-size: 2em
+}
+
+.popup .button {
+    height: 35px;
+    width: 125px;
+    margin: 12px;
+    background: #55bb8f;
+    color: #ffffff;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 5px 2px 20px 0 rgba(46, 61, 73, 0.37);
+}
+
+/*Device Scaling*/
+@media screen and (min-width: 501px) and (max-width: 800px) {
+    .deck {
+        width: 80vw;
+        min-height: 80vw;
+        padding: 2em;
+    }
+    .deck .card {
+        width: 16vw;
+        height: 16vw;
+    }
+    .score-panel {
+        width: 70vw;
+    }
+    .popup {
+        width: 80vw;
+        font-size: 22px;
+    }
+    .score-panel {
+        font-size: 1.5em;
+        margin-top: 22px;
+    }
+
+
+}
+
+@media screen and (max-width: 500px) {
+    .deck {
+        width: 90vw;
+        min-height: 90vw;
+        padding: 0.8em;
+    }
+    .deck .card {
+        width: 18vw;
+        height: 18vw;
+    }
+    .score-panel {
+        width: 80vw;
+    }
+    .popup {
+        width: 90vw;
+    }
+    .score-panel {
+        font-size: 1.3em;
+        margin-top: 22px;
+    }
+
+}
+
+@media screen and (min-width: 801px) {
+    .popup {
+        width: 80vw;
+        font-size: 24px;
+    }
+    .score-panel {
+        font-size: 1.5em;
+        margin-top: 22px;
+    }
+}

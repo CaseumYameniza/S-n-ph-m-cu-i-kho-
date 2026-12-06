@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="Center.css">
+</head>
+<body>
+<div class="RegisterLoginContainer">
+<div class="RegisterLoginTitle">Register</div>
+<div class="Form">
+    <form method="get" id="registerForm">
+        <div>Email:</div>
+        <label for="email"></label>
+        <input class="ThanhNhap" type="email" name="email" id="email" placeholder="Example: abcd@gmail.com" autocomplete="email" required title="Please enter your email.">
+        <br>
+        <div>Password:</div>
+        <label for="password"></label>
+        <input class="ThanhNhap" type="password" name="password" id="password" required title="Please enter your password">
+        <br>
+        <div>Verify Password:</div>
+        <label for="verifyPassword"></label>
+        <input class="ThanhNhap" type="password" name="verifyPassword" id="verifyPassword" required title="Please enter your verify password">
+        <br>
+        <button class="button" type="button" id="toggle">Show</button>
+        <br>
+        <button class="button" type="submit">Submit</button>
+    </form>
+    <div>Have an account? <a class="Link" href="Login.html" style="color: white;">Login.</a></div>
+</div>
+</div>
+
+    <script src="Register.js"></script>
+</body>
+</html>
