@@ -21,7 +21,10 @@ const email = document.getElementById("email")
     if (passwordInput.value !== verifyPasswordInput.value){
         alert("Password and Verify password is not match!");
         return;
-    }
+    } else if(passwordInput.value.length < 8 || passwordInput.value.length > 20){
+      alert("Password length must be 8 to 20!");
+      return;
+    };
     let user = {
         id: userStorage.length + 1,
         email: email.value.trim(),
