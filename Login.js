@@ -17,7 +17,7 @@ loginForm.addEventListener("submit", (e) =>{
             if(passwordInput1.value == userStorage[id].password){
                 alert("Login successful.");
                 localStorage.setItem("username", JSON.stringify(email1.value.trim()))  
-                window.location.replace("Main.html");
+                window.location.replace("index.html");
             } else {
                 e.preventDefault();
                 alert("Password or email is not true. Please try again");
