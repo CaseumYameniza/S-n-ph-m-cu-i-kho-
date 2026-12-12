@@ -9,21 +9,22 @@ const loginForm =document.getElementById("loginForm")
         passwordInput1.type = passwordHide1 ? "text" : "password";
         btn1.textContent =passwordHide1 ? "Hide" : "Show";
     });  
-loginForm.addEventListener("submit", (e) =>{
+loginForm.addEventListener("submit", (e) => {
     e.preventDefault();
-    for (let i=0; i<userStorage.length; i++){
-        if(email1.value.trim() == userStorage[i].email){
-            let id = i;
-            if(passwordInput1.value == userStorage[id].password){
-                alert("Login successful.");
-                localStorage.setItem("username", JSON.stringify(email1.value.trim()))  
-                window.location.replace("index.html");
-            } else {
-                e.preventDefault();
-                alert("Password or email is not true. Please try again");
-                return;
-            };
-            break;
-        };
-    };
-})
+
+    const user = userStorage.find(u => u.email === email1.value.trim());
+
+    if (!user) {
+        alert("Account does not exist.");
+        return;
+    }
+
+    if (user.password !== passwordInput1.value) {
+        alert("Password or email is not true. Please try again");
+        return;
+    }
+
+    alert("Login successful.");
+    localStorage.setItem("username", JSON.stringify(email1.value.trim()));
+    window.location.replace("index.html");
+});

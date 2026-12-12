@@ -1,4 +1,4 @@
-const API_KEY = "30f3b5a06329606096812c293a540544"
+const API_KEY = "9d7936e1c8aa63449f08a2eb2a1bb0c1"
 
 function getLocation() {
     if (!navigator.geolocation) {

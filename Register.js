@@ -25,6 +25,10 @@ const email = document.getElementById("email")
       alert("Password length must be 8 to 20!");
       return;
     };
+    if (userStorage.some(u => u.email === email.value.trim())) {
+        alert("Email already registered!");
+        return;
+    };
     let user = {
         id: userStorage.length + 1,
         email: email.value.trim(),

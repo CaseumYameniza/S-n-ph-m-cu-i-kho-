@@ -21,17 +21,16 @@ watchButton.addEventListener("click", () =>{
 
 if (!stored) {
     window.location.replace("Login.html");
-}
+} else {
 const username = JSON.parse(stored);
 icon.textContent = username[0].toUpperCase();
-const logOut = document.getElementById("LogOut");
 const logOutPopUp = document.getElementById("logOutPopUp");
 const confirmLogOut = document.getElementById("confirmLogOut")
 
 icon.addEventListener("click",(e) => {
     e.stopPropagation();
     logOutPopUp.classList.toggle("show");
-    usernamePopUp.textContent = stored;
+    usernamePopUp.textContent = username;
 });
 confirmLogOut.addEventListener("click",() => {
     localStorage.removeItem("username");
@@ -39,4 +38,5 @@ confirmLogOut.addEventListener("click",() => {
 })
 document.addEventListener("click", () => {
     logOutPopUp.classList.remove("show")
-})
+});
+}
