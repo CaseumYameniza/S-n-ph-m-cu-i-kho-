@@ -3,7 +3,8 @@ const stored = localStorage.getItem("username");
 const playButton1 = document.getElementById("FlappyPlayButton");
 const playButton2 = document.getElementById("MemoryPlayButton");
 const playButton3 = document.getElementById("SnakePlayButton");
-const watchButton = document.getElementById("CinemaButton")
+const watchButton = document.getElementById("CinemaButton");
+const usernamePopUp = document.getElementById("UsernamePopUp");
 
 playButton3.addEventListener("click", () =>{
     window.open("Snake-Game-master/home.html")
@@ -29,7 +30,8 @@ const confirmLogOut = document.getElementById("confirmLogOut")
 
 icon.addEventListener("click",(e) => {
     e.stopPropagation();
-    logOutPopUp.classList.toggle("show")
+    logOutPopUp.classList.toggle("show");
+    usernamePopUp.textContent = stored;
 });
 confirmLogOut.addEventListener("click",() => {
     localStorage.removeItem("username");

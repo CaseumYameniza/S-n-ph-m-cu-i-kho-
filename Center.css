@@ -73,7 +73,7 @@ body {
     color: white;
     border-radius: 50%;
     text-align: center;
-    font-size: 55px;
+    font-size: 45px;
     width: 70px;
     height: 70px;
     font-weight: 700;
@@ -84,11 +84,16 @@ body {
 .LogOutPopUp {
     display: none;
     position: absolute;
-    right: 7px;
+    right: -2px;
     top: 80px;
+    background-color: var(--bg-surface);
+    border: solid 2px white;
+    color: var(--accent-color);
+    font-weight: 700;
 }
 .LogOutPopUp.show {
-    display: block;
+    display: flex;
+    flex-direction: column;
 }
 #confirmLogOut {
     background-color: var(--bg-main);
@@ -96,6 +101,11 @@ body {
     font-size: 15px;
     font-weight: 700;
     font-family: var(--font-body);
+    position:relative;
+}
+#confirmLogOut:hover {
+    background-color: var(--accent-color);
+    color: var(--bg-main);
 }
 
 .WeatherBox {
@@ -157,14 +167,21 @@ body {
     color: white;
     width: 7vw;
 }
-.colorChange {
-    color: white
+.PlayButton:hover {
+    background-color: white;
+    color: var(--accent-color);
 }
-.colorChange:hover{
-    color: var(--bg-main)
+.WatchButton {
+    background-color: rgb(245,208,91);
+    color: white;
+    width: 7vw;
+}
+.WatchButton:hover {
+    background-color: white;
+    color: rgb(245,208,91);
 }
 .FootBar {
-    background-color: var(--accent-color);
+    background-color: var(--bg-surface);
     position: relative;
     top: 50px;
     color: white;
@@ -175,7 +192,7 @@ body {
 
 
 .FootBar2 {
-    background-color: var(--accent-color);
+    background-color: var(--bg-surface);
     position: fixed;
     bottom: 0px;
     color: white;
