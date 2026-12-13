@@ -20,6 +20,8 @@
     font-size: 39px;
     font-weight: bold;
     font-family: 'New Tegomin', serif;
+    color: rgb(245,208,91);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
 }
 
 #hiscoreBox{
@@ -28,6 +30,8 @@
     font-size: 39px;
     font-weight: bold;
     font-family: 'New Tegomin', serif;
+    color: rgb(245,208,91);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
 }
 
 #board{

@@ -7,16 +7,16 @@ const watchButton = document.getElementById("CinemaButton");
 const usernamePopUp = document.getElementById("UsernamePopUp");
 
 playButton3.addEventListener("click", () =>{
-    window.open("Snake-Game-master/home.html")
+    window.open("Snake-Game-master/home.html", "_self")
 })
 playButton2.addEventListener("click", () =>{
-    window.open("memory-game-master/index.html")
+    window.open("memory-game-master/index.html", "_self")
 })
 playButton1.addEventListener("click", () =>{
-    window.open("JS-Flappy-Bird-master/index.html")
+    window.open("JS-Flappy-Bird-master/index.html", "_self")
 })
 watchButton.addEventListener("click", () =>{
-    window.open("Cinema.html")
+    window.open("Cinema.html", "_self")
 })
 
 if (!stored) {

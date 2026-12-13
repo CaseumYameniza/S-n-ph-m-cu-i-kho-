@@ -14,10 +14,11 @@ body {
     height: 100%;
     margin: 0;
     padding: 0;
+    color: white;
 }
 
 body {
-    background: #ffffff url('../img/geometry2.png'); /* Background pattern from Subtle Patterns */
+    background: rgb(11, 14, 20); /* Background pattern from Subtle Patterns */
     font-family: 'Coda', cursive;
 }
 
@@ -37,7 +38,11 @@ header .timer {
 
 h1 {
     font-family: 'Open Sans', sans-serif;
-    font-weight: 300;
+    font-weight: 700;
+    color: white;
+}
+h2 {
+    color: white;
 }
 
 /*
@@ -47,7 +52,7 @@ h1 {
 .deck {
     width: 660px;
     min-height: 680px;
-    background: linear-gradient(160deg, #02ccba 0%, #aa7ecd 100%);
+    background: linear-gradient(160deg, rgb(245,208,91) 0%, #aa7ecd 100%);
     padding: 32px;
     border-radius: 10px;
     box-shadow: 12px 15px 20px 0 rgba(46, 61, 73, 0.5);
@@ -129,12 +134,14 @@ Styles for Popup
     height: 300px;
     width: 425px;
     font-size: 20px;
-    color: #333;
+    color: white;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    background: linear-gradient(160deg, rgb(245,208,91) 0%, #aa7ecd 100%);
+    opacity: 0.9;
 }
 
 .popup > * {
