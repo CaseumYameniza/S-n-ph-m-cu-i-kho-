@@ -4,6 +4,7 @@ const foodSound = new Audio('music/food.mp3');
 const gameOverSound = new Audio('music/gameover.mp3');
 const moveSound = new Audio('music/move.mp3');
 const musicSound = new Audio('music/music.mp3');
+const MIN_SCALE = 0.4;
 let speed = 19;
 let score = 0;
 let lastPaintTime = 0;
@@ -42,6 +43,7 @@ function isCollide(snake) {
 function gameEngine(){
     // Part 1: Updating the snake array & Food
     if(isCollide(snakeArr)){
+        document.documentElement.style.overflow = ""; // mở cuộn lại
         gameOverSound.play();
         musicSound.pause();
         inputDir =  {x: 0, y: 0}; 
@@ -61,7 +63,7 @@ function gameEngine(){
             hiscoreBox.innerHTML = "HiScore: " + hiscoreval;
         }
         scoreBox.innerHTML = "Score: " + score;
-        snakeArr.unshift({x: snakeArr[0].x + inputDir.x, y: snakeArr[0].y + inputDir.y});
+        snakeArr.unshift({...snakeArr[0]});
         let a = 2;
         let b = 16;
         food = {x: Math.round(a + (b-a)* Math.random()), y: Math.round(a + (b-a)* Math.random())}
@@ -88,6 +90,9 @@ function gameEngine(){
         }
         else{
             snakeElement.classList.add('snake');
+            const t = index / (snakeArr.length - 1);
+            const scale = 1 - t * (1 - MIN_SCALE);
+            snakeElement.style.transform = `scale(${scale})`;
         }
         board.appendChild(snakeElement);
     });
@@ -114,8 +119,10 @@ else{
 
 window.requestAnimationFrame(main);
 window.addEventListener('keydown', e =>{
-    inputDir = {x: 0, y: 1} // Start the game
+    if (!["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(e.key)) return;
     moveSound.play();
+    window.scrollTo({ top: 0, behavior: "instant" }); // đưa khung game về đúng vị trí
+    document.documentElement.style.overflow = "hidden"; // khoá cuộn
     switch (e.key) {
         case "ArrowUp":
             console.log("ArrowUp");

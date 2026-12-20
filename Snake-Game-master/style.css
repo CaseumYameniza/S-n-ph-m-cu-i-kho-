@@ -48,15 +48,15 @@
     background: linear-gradient(rgb(240, 124, 124), rgb(228, 228, 129));
     border: 2px solid rgb(34, 4, 34); 
     transform: scale(1.02);
-    border-radius: 9px;
+    border-radius: 40%;
 }
 
 .snake{
     background-color: purple;
-    border: .25vmin solid white;
 }
 
 .food{
     background: linear-gradient(red, purple);
     border: .25vmin solid black;
+    border-radius: 9px;
 }
