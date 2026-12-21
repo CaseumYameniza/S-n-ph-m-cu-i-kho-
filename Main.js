@@ -3,9 +3,14 @@ const stored = localStorage.getItem("username");
 const playButton1 = document.getElementById("FlappyPlayButton");
 const playButton2 = document.getElementById("MemoryPlayButton");
 const playButton3 = document.getElementById("SnakePlayButton");
+const playButton4 = document.getElementById("ChessPlayButton");
 const watchButton = document.getElementById("CinemaButton");
 const usernamePopUp = document.getElementById("UsernamePopUp");
 
+
+playButton4.addEventListener("click", () =>{
+    window.open("chess.html", "_self")
+})
 playButton3.addEventListener("click", () =>{
     window.open("Snake-Game-master/home.html", "_self")
 })
