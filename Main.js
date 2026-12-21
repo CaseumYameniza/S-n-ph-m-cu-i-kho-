@@ -4,10 +4,13 @@ const playButton1 = document.getElementById("FlappyPlayButton");
 const playButton2 = document.getElementById("MemoryPlayButton");
 const playButton3 = document.getElementById("SnakePlayButton");
 const playButton4 = document.getElementById("ChessPlayButton");
+const playButton5 = document.getElementById("MathPlayButton");
 const watchButton = document.getElementById("CinemaButton");
 const usernamePopUp = document.getElementById("UsernamePopUp");
 
-
+playButton5.addEventListener("click", () =>{
+    window.open("Math_game.html", "_self")
+})
 playButton4.addEventListener("click", () =>{
     window.open("chess.html", "_self")
 })

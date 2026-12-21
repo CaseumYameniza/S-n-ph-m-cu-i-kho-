@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Center.css">
+    <link rel="stylesheet" href="Math_game.css">
+</head>
+<body style="display: flex;flex-direction: column;align-items: center;"> 
+    <div class="Title">10 MAD QUESTIONS!!!</div>
+<div class="MathBox">
+  <div class="Second">
+    <div id="HienThiPhepToan"></div>
+    <label for="answer"></label>
+    <input class="MathInput" inputmode="text" type="text" name="answer" id="answer">
+    <br>
+    <button style="position: absolute;bottom: 10px;" class="button" type="button" id="enter">Enter</button>
+  </div>  
+  <div class="Start">
+    <div id="TieuDe">Hãy chọn mức độ:</div>
+    <label for="level"></label>
+    <select name="level" id="level" class="select">
+        <option value="Easy">Easy</option>
+        <option value="Medium">Medium</option>
+        <option value="Hard">Hard</option>
+        <option value="Nightmare">Nightmare</option>
+    </select>
+    <br>
+    <button class="button" type="button" id="start" style="font-size: 20px;">Start</button>
+  </div> 
+</div>
+
+<div class="FootBar2">
+  <a class="NavBarTitle Link" href="index.html#NavBar" style="font-size: 40px;"><div style="color: rgb(245,208,91);">Caseum</div>
+      <div style="color: var(--accent-color);">Playground</div>
+  </a>
+  <div class="FootBarColumn2">
+    <div style="color: white;">© Copyright to ...</div>
+    <div style="color: white;display: flex;flex-direction: row;gap: 20px;font-size: 20px;">
+      <a href="https://www.facebook.com/CaseumYameniza" style="color: white;" target="_blank">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+          <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+        </svg>
+      </a>
+      <div>Hotline: 0123abcxyz</div>
+    </div>
+  </div>  
+</div>
+
+
+    <script>
+        document.getElementById('answer').addEventListener('input', function () {
+          let v = this.value.replace(/[^\d-]/g, '');   
+          v = v.replace(/(?!^)-/g, '');             
+          this.value = v;
+        });
+        const hienThiPhepToan = document.getElementById("HienThiPhepToan");
+        const enterButton = document.getElementById("enter");
+        const select = document.getElementById("level");
+        const start = document.getElementById("start");
+        const inputVisibility = document.getElementById("answer");
+        const startBox = document.querySelector(".Start");
+        const tieuDe = document.getElementById("TieuDe");
+
+        function check(a,b){
+            if (a == b){
+                alert("Đúng rồi");
+                return true;
+            } else {
+                alert("Sai rồi. Đáp án là " + b);
+                return false
+            }
+        };
+
+let max = 10;
+    enterButton.style.visibility = "hidden";
+    inputVisibility.style.visibility = "hidden";
+    hienThiPhepToan.style.visibility = "hidden";
+
+start.addEventListener("click", () => {
+    const mucDo = { Easy: 10, Medium: 20, Hard: 100, Nightmare: 1000 };
+    max = mucDo[select.value];
+
+    startBox.style.display = "none"; // ẩn cả khung, gồm tiêu đề, ô chọn và nút
+    enterButton.style.visibility = "visible";
+    inputVisibility.style.visibility = "visible";
+    hienThiPhepToan.style.visibility = "visible";
+
+    i = 0;
+    soCauDung = 0;
+    cauHoiMoi();
+});
+
+
+let i = 0;
+let g = 0;
+
+function cauHoiMoi() {
+    let a = Math.floor(Math.random() * max);
+    let b = Math.floor(Math.random() * max);
+    let f = Math.floor(Math.random() * 2);
+    if (f == 0) {
+        g = a + b;
+        hienThiPhepToan.textContent = a + " + " + b;
+    } else {
+        g = a - b;
+        hienThiPhepToan.textContent = a + " - " + b;
+    }
+    document.getElementById("answer").value = "";
+}
+    let soCauDung = 0
+enterButton.addEventListener("click", () => {
+    let input = document.getElementById("answer").value;
+    if (input === "" || input === "-") return;
+    if (check(input, g,)) soCauDung++;
+    i++;
+    if (i < 10) {
+        cauHoiMoi();
+    }   else {
+        tieuDe.textContent = "Bạn đúng " + soCauDung + "/10 câu!";
+        hienThiPhepToan.style.visibility = "hidden";
+        enterButton.style.visibility = "hidden";
+        inputVisibility.style.visibility = "hidden";
+        startBox.style.display = "";
+        start.textContent = "Chơi lại";
+    }
+    });
+
+    </script>
+</body>
+</html>

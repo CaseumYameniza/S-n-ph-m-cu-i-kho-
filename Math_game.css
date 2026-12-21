@@ -1,0 +1,92 @@
+:root {
+  --bg-main: rgb(11, 14, 20);
+  --bg-surface: rgb(18, 22, 31);
+  --accent-color: rgb(245,208,91);
+  --white: rgb(240, 238, 233);
+  --font-heading: ui-rounded, 'Arial Rounded MT Bold', 'Trebuchet MS', sans-serif;
+  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+* {
+  font-family: var(--font-body);
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background-color: var(--bg-main);
+}
+.select {
+    color: var(--white);
+    background-color: var(--accent-color);
+    border: none;
+    outline: none;
+    font-weight: 700;
+    font-size: 30px;
+    border-radius: 10px;
+}
+.button {
+    border: none;
+    outline: none;
+    color: var(--white);
+    background-color: var(--accent-color);
+    border-radius: 10px;
+    font-size: 20px;
+}
+.button:hover {
+    background-color: var(--white);
+    color: black;
+}
+#HienThiPhepToan {
+    color: var(--accent-color);
+    font-size: 35px;
+    font-weight: 700;
+}
+.MathBox {
+    width: 450px;
+    height: 200px;
+    background-color: var(--bg-surface);
+    font-size: 20px;
+    top: 100px;
+    position: relative;
+    border: 1px solid var(--accent-color);
+    background: linear-gradient(160deg, #151b28 0%, #aa7ecd 100%);
+    border-radius: 25px;
+}
+.Title {
+    font-family: var(--font-heading);
+    color: var(--accent-color);
+    font-weight: 700;
+    font-size: 40px;
+    text-align: center;
+    position: relative;
+    top: 90px;
+}
+.Start {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    height: 200px;
+    width: 450px;
+}
+.Second {
+    display: flex;
+    flex-direction: column;
+    width: 450px;
+    height: 200px;
+    align-items: center;
+    position: absolute;
+}
+.MathInput {
+    width: 400px;
+    font-weight: 700;
+    font-size: 35px;
+    text-align: center;
+}
+#TieuDe {
+    color: var(--accent-color);
+    font-size: 30px;
+    font-weight: 700;
+
+}
