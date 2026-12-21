@@ -101,9 +101,6 @@ body {
 #LogOut:hover #Icon {
     filter: brightness(1.1);
 }
-.LogOutPopUp {
-    z-index: 10;
-}
 .UserMenu {
     position: relative;
 }
@@ -111,11 +108,12 @@ body {
     display: none;
     position: absolute;
     right: -2px;
-    top: 80px;
+    top: 68px;
     background-color: var(--bg-surface);
     border: solid 2px white;
     color: var(--accent-color);
     font-weight: 700;
+    z-index: 10;
 }
 .LogOutPopUp.show {
     display: flex;
