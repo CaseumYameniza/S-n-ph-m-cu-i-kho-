@@ -126,6 +126,9 @@ enterButton.addEventListener("click", () => {
         start.textContent = "Chơi lại";
     }
     });
+document.getElementById("answer").addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.repeat) enterButton.click();
+});
 
     </script>
 </body>

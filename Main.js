@@ -35,7 +35,7 @@ icon.textContent = username[0].toUpperCase();
 const logOutPopUp = document.getElementById("logOutPopUp");
 const confirmLogOut = document.getElementById("confirmLogOut")
 
-icon.addEventListener("click",(e) => {
+document.getElementById("LogOut").addEventListener("click", (e) => {
     e.stopPropagation();
     logOutPopUp.classList.toggle("show");
     usernamePopUp.textContent = username;
