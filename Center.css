@@ -268,3 +268,67 @@ body {
     flex-direction: row;
     font-family: var(--font-heading);
 }
+.DogPopUpBox {
+    position: fixed;
+    inset: 0;   
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+#DogQuitButton {
+    position: absolute;
+    background-color: red;
+    color: white;
+    right: 0px;
+    top: 0px;
+    font-weight: 700;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+}
+#DogQuitButton:hover {
+    background-color: white;
+    color: black;
+}
+#DogImage {
+    width: 200px;
+    height: 200px;
+    max-width: 40vw;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.DogPopUpContent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    background-color: var(--bg-surface);
+    padding: 20px;
+    border: 1px solid var(--white);
+    border-radius: 10px;
+    position: relative;
+}
+.DogPopUpContentColumnTwo {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: var(--accent-color);
+    font-weight: 700;
+}
+.DogPopUpContentRowTwo {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: var(--accent-color);
+    font-weight: 700;
+    gap: 20px;
+    font-size: 15px;
+}
+#DogPopUpContentTitle {
+    font-size: 30px;
+    color: var(--accent-color);
+    font-weight: 700;
+    text-align: center;
+}
