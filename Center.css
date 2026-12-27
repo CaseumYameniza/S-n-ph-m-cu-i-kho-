@@ -75,7 +75,7 @@ body {
     display: flex;
     flex-direction: column;
     font-weight: 700;
-    font-size: 40px;
+    font-size: 38px;
     font-family: var(--font-heading);
     color: white;
 }
