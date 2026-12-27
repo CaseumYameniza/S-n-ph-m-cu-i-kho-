@@ -1,3 +1,11 @@
+:root {
+  --bg-main: rgb(11, 14, 20);
+  --bg-surface: rgb(18, 22, 31);
+  --accent-color: rgb(245,208,91);
+  --white: rgb(240, 238, 233);
+  --font-heading: ui-rounded, 'Arial Rounded MT Bold', 'Trebuchet MS', sans-serif;
+  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}
 .FootBar {
     background-color: rgb(18, 22, 31);
     position: relative;
