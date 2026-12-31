@@ -60,6 +60,10 @@ export class Game {
 		requestAnimationFrame(() => {
 			this.render();
 		});
+		this.ctx.canvas.addEventListener("pointerdown", e => {
+	    e.preventDefault();
+	    if (this.bird.alive && !this.config.paused) this.bird.flap();
+});
 	}
 
 	update() {
