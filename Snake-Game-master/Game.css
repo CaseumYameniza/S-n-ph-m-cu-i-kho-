@@ -36,3 +36,22 @@
     font-size: 20px;
     gap: 5px;
 }
+.ButtonBox {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    bottom: 0px;
+}
+.ButtonBoxRow2 {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.SnakeButton {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+}
